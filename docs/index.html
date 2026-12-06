@@ -85,7 +85,7 @@
       box-shadow: 0 0 40px rgba(255, 107, 44, .35);
       transition: transform .3s;
     }
-    .avatar .face { font-size: 4.5rem; line-height: 1; user-select: none; }
+    .avatar .face { width: 100%; height: 100%; border-radius: 50%; user-select: none; }
     .avatar::before, .avatar::after {
       content: '';
       position: absolute;
@@ -194,7 +194,34 @@
     </section>
 
     <section class="stage">
-      <div id="avatar" class="avatar"><span class="face">🔥</span></div>
+      <div id="avatar" class="avatar">
+        <svg class="face" viewBox="0 0 200 200" role="img" aria-label="Ne Zha">
+          <!-- Fondo de llamas -->
+          <path d="M100 6 C130 30 120 52 150 66 C168 74 190 90 190 120 C190 160 150 194 100 194 C50 194 10 160 10 120 C10 90 32 74 50 66 C80 52 70 30 100 6 Z" fill="#ff6b2c" opacity=".55"/>
+          <!-- Cuerpo y armadura -->
+          <path d="M52 200 C54 170 70 158 100 158 C130 158 146 170 148 200 Z" fill="#c62828"/>
+          <path d="M70 168 L130 168 L124 200 L76 200 Z" fill="#ffc857"/>
+          <path d="M66 176 L134 176" stroke="#8a1c1c" stroke-width="4"/>
+          <!-- Cabeza -->
+          <ellipse cx="100" cy="112" rx="50" ry="48" fill="#ffe0c2"/>
+          <!-- Pelo rojo con dos moños -->
+          <circle cx="58" cy="58" r="20" fill="#d62828"/>
+          <circle cx="142" cy="58" r="20" fill="#d62828"/>
+          <path d="M50 96 C46 60 66 60 100 62 C134 60 154 60 150 96 C140 76 60 76 50 96 Z" fill="#d62828"/>
+          <path d="M44 56 L72 66" stroke="#ffc857" stroke-width="5" stroke-linecap="round"/>
+          <path d="M156 56 L128 66" stroke="#ffc857" stroke-width="5" stroke-linecap="round"/>
+          <!-- Cara -->
+          <circle cx="82" cy="114" r="6" fill="#1a1a1a"/>
+          <circle cx="118" cy="114" r="6" fill="#1a1a1a"/>
+          <circle cx="84" cy="112" r="2" fill="#fff"/>
+          <circle cx="120" cy="112" r="2" fill="#fff"/>
+          <path d="M74 102 Q82 98 90 102" stroke="#7a2e1f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M110 102 Q118 98 126 102" stroke="#7a2e1f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <circle cx="70" cy="132" r="9" fill="#ff8a80" opacity=".6"/>
+          <circle cx="130" cy="132" r="9" fill="#ff8a80" opacity=".6"/>
+          <path d="M88 134 Q100 148 112 134" stroke="#7a2e1f" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
       <div id="status" class="status">Pulsa el micrófono para empezar</div>
     </section>
 
